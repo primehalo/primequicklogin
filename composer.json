@@ -1,10 +1,10 @@
 {
 	"name": "primehalo/primequicklogin",
 	"type": "phpbb-extension",
-	"description": "Adds a quick login form to the header of every page.",
+	"description": "Adds a quick login form for guests to the page header.",
 	"homepage": "http://www.absoluteanime.com/_phpbb-extensions_/",
-	"version": "1.1.0",
-	"time": "2018-04-24",
+	"version": "1.2.0",
+	"time": "2026-12-13",
 	"license": "GPL-2.0-only",
 	"authors": [
 		{
@@ -15,18 +15,18 @@
 		}
 	],
 	"require": {
-		"php": ">=5.3.3"
+		"php": ">=5.4.7"
 	},
 	"extra": {
 		"display-name": "Prime Quick Login",
 		"soft-require": {
-			"phpbb/phpbb": ">=3.2.0,<3.3.0@dev"
+			"phpbb/phpbb": ">=3.2.0,<4.0.0@dev"
+		},
+		"version-check": {
+			"host": "www.absoluteanime.com",
+			"directory": "/_phpbb-extensions_/versioncheck",
+			"filename": "primequicklogin.json",
+			"ssl": true
 		}
-	},
-	"version-check": {
-	    "host": "www.absoluteanime.com",
-		"directory": "/_phpbb-extensions_/versioncheck",
-		"filename": "primequicklogin.json",
-		"ssl": true
 	}
 }

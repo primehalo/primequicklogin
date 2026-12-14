@@ -3,6 +3,7 @@ services:
         class: primehalo\primequicklogin\event\listener
         arguments:
             - '@config'
+            - '@request'
             - '@template'
             - '@user'
             - '%core.root_path%'
